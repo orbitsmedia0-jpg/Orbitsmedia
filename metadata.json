@@ -1,0 +1,6 @@
+{
+  "name": "Orbitsmedia",
+  "description": "Orbitsmedia — Influencer Marketing Agency. Where brands meet influence. Strategy, creativity and real growth.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

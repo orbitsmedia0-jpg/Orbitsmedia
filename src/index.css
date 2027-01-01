@@ -1,0 +1,56 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+
+  --color-orbit-navy: #141747;
+  --color-orbit-navy-deep: #10123b;
+  --color-orbit-cobalt: #2f38ce;
+  --color-orbit-cobalt-hover: #252ca8;
+  --color-orbit-gold: #e9be4a;
+  --color-orbit-gold-soft: #f5d97e;
+  --color-orbit-mist: #f6f7fd;
+  --color-orbit-lavender: #eaeefc;
+  --color-orbit-sand: #efe2c8;
+  --color-orbit-sand-light: #f6edd9;
+  --color-orbit-muted: #4d5178;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    color: var(--color-orbit-navy);
+    background-color: var(--color-orbit-mist);
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *, *::before, *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+.hero-atmosphere {
+  background:
+    radial-gradient(ellipse 75% 65% at 15% 15%, rgba(226, 232, 255, 0.95) 0%, rgba(226, 232, 255, 0) 70%),
+    radial-gradient(ellipse 70% 70% at 88% 92%, rgba(238, 222, 187, 0.92) 0%, rgba(238, 222, 187, 0) 72%),
+    linear-gradient(155deg, #e7ebfc 0%, #f4f5fc 46%, #f0e3c7 100%);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.text-balance {
+  text-wrap: balance;
+}
